@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/36278276/README.md)
 # ML-KEM (FIPS 203) in Python
 
-An educational Python implementation of **ML-KEM**, NIST's post-quantum key-encapsulation standard (FIPS 203, August 2024), built with only the Python standard library and validated against NIST's official test vectors.
+A Python implementation of **ML-KEM**, NIST's post-quantum key-encapsulation standard (FIPS 203, August 2024), built with only the Python standard library and validated against NIST's official test vectors.
 
 > **Educational use only.** This code is not constant-time and has not been hardened against side-channel attacks. Do not use it to protect real data.
 
