@@ -91,7 +91,7 @@ These match FIPS 203 and are checked by the test suite.
 
 ## Acknowledgments
 
-This project was developed with guidance from an AI assistant (Claude). All code was verified by the test suite and NIST's ACVP test vectors. The [kyber-py](https://github.com/GiacomoPope/kyber-py) implementation by Giacomo Pope was consulted as a reference while debugging.
+This project was developed with guidance from an AI assistant. All code was verified by the test suite and NIST's ACVP test vectors. The [kyber-py](https://github.com/GiacomoPope/kyber-py) implementation by Giacomo Pope was consulted as a reference while debugging.
 
 ## References
 
