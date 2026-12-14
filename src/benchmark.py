@@ -12,6 +12,9 @@ def median_ms(fn):
         times.append((time.perf_counter() - start) * 1000)
     return statistics.median(times)
 
+for p in PARAMS.values():
+    for _ in range(20): keygen(p)
+
 print(f"{'Parameter set':<14}{'KeyGen (ms)':>12}{'Encaps (ms)':>13}{'Decaps (ms)':>13}")
 for name, p in PARAMS.items():
     ek, dk = keygen(p)
@@ -20,4 +23,4 @@ for name, p in PARAMS.items():
     en = median_ms(lambda: encaps(ek, p))
     de = median_ms(lambda: decaps(dk, c, p))
     print(f"{name:<14}{kg:>12.2f}{en:>13.2f}{de:>13.2f}")
-    
+
